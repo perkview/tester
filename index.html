@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureVerse - Extraordinary Experience</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        :root{
+            --primary:#007BFF;
+            --secondary:#40E0D0;
+            --success:#28A745;
+            --warning:#FFC107;
+            --light:#F5F5F5;
+            --dark:#111827;
+        }
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            background: linear-gradient(135deg,#0f172a,#111827,#1e3a8a);
+            color:#fff;
+            font-family: 'Segoe UI',sans-serif;
+            overflow-x:hidden;
+        }
+
+        .navbar{
+            backdrop-filter: blur(15px);
+            background: rgba(255,255,255,0.08);
+        }
+
+        .hero{
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            position:relative;
+            overflow:hidden;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            width:600px;
+            height:600px;
+            background:rgba(64,224,208,.15);
+            border-radius:50%;
+            top:-200px;
+            right:-150px;
+            filter:blur(100px);
+        }
+
+        .hero::after{
+            content:"";
+            position:absolute;
+            width:500px;
+            height:500px;
+            background:rgba(0,123,255,.15);
+            border-radius:50%;
+            bottom:-150px;
+            left:-150px;
+            filter:blur(100px);
+        }
+
+        .glass-card{
+            background:rgba(255,255,255,0.08);
+            border:1px solid rgba(255,255,255,0.15);
+            backdrop-filter:blur(15px);
+            border-radius:25px;
+            transition:.4s;
+        }
+
+        .glass-card:hover{
+            transform:translateY(-10px);
+            box-shadow:0 20px 40px rgba(0,0,0,.25);
+        }
+
+        .hero-title{
+            font-size:4rem;
+            font-weight:800;
+            line-height:1.1;
+        }
+
+        .gradient-text{
+            background:linear-gradient(90deg,#40E0D0,#00BFFF,#ffffff);
+            -webkit-background-clip:text;
+            -webkit-text-fill-color:transparent;
+        }
+
+        .btn-custom{
+            background:linear-gradient(90deg,#007BFF,#40E0D0);
+            border:none;
+            color:white;
+            font-weight:600;
+            padding:14px 32px;
+            border-radius:50px;
+        }
+
+        .btn-custom:hover{
+            transform:translateY(-2px);
+            color:white;
+        }
+
+        .floating{
+            animation:float 4s ease-in-out infinite;
+        }
+
+        @keyframes float{
+            0%,100%{
+                transform:translateY(0px);
+            }
+            50%{
+                transform:translateY(-15px);
+            }
+        }
+
+        .feature-icon{
+            font-size:3rem;
+            color:#40E0D0;
+        }
+
+        .stats{
+            padding:80px 0;
+        }
+
+        .stat-number{
+            font-size:3rem;
+            font-weight:800;
+            color:#40E0D0;
+        }
+
+        .feature-section{
+            padding:100px 0;
+        }
+
+        .feature-card{
+            height:100%;
+            padding:35px;
+        }
+
+        .cta-section{
+            padding:100px 0;
+        }
+
+        footer{
+            background:rgba(255,255,255,.05);
+            padding:30px 0;
+        }
+
+        @media(max-width:768px){
+            .hero-title{
+                font-size:2.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+            <i class="bi bi-stars"></i> FutureVerse
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Features</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Technology</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container position-relative">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <h1 class="hero-title">
+                    Welcome To The
+                    <span class="gradient-text">Future Of Web</span>
+                </h1>
+
+                <p class="lead mt-4 text-light">
+                    A futuristic digital experience powered by modern design,
+                    advanced technology, and extraordinary creativity.
+                </p>
+
+                <div class="mt-4">
+                    <a href="#" class="btn btn-custom me-3">
+                        Get Started
+                    </a>
+
+                    <a href="#" class="btn btn-outline-light">
+                        Explore
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-6 mt-5 mt-lg-0">
+                <div class="glass-card p-5 floating">
+                    <h3>🚀 Innovation Dashboard</h3>
+                    <p class="mt-3">
+                        Experience a new generation interface built with
+                        responsiveness, speed, and immersive design.
+                    </p>
+
+                    <div class="row text-center mt-4">
+                        <div class="col-4">
+                            <h2>99%</h2>
+                            <small>Performance</small>
+                        </div>
+                        <div class="col-4">
+                            <h2>24/7</h2>
+                            <small>Support</small>
+                        </div>
+                        <div class="col-4">
+                            <h2>AI</h2>
+                            <small>Powered</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+    <div class="container">
+        <div class="row text-center">
+
+            <div class="col-md-3 mb-4">
+                <div class="glass-card p-4">
+                    <div class="stat-number">10K+</div>
+                    <p>Users</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div class="glass-card p-4">
+                    <div class="stat-number">500+</div>
+                    <p>Projects</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div class="glass-card p-4">
+                    <div class="stat-number">99%</div>
+                    <p>Success Rate</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div class="glass-card p-4">
+                    <div class="stat-number">24/7</div>
+                    <p>Support</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="feature-section">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Amazing Features</h2>
+            <p>Everything needed for a next-generation digital experience.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+                <div class="glass-card feature-card">
+                    <i class="bi bi-lightning-charge-fill feature-icon"></i>
+                    <h4 class="mt-3">Ultra Fast</h4>
+                    <p>
+                        Lightning-fast loading speeds with optimized architecture.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="glass-card feature-card">
+                    <i class="bi bi-phone feature-icon"></i>
+                    <h4 class="mt-3">Responsive</h4>
+                    <p>
+                        Perfect viewing experience on all devices and screens.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="glass-card feature-card">
+                    <i class="bi bi-shield-check feature-icon"></i>
+                    <h4 class="mt-3">Secure</h4>
+                    <p>
+                        Enterprise-grade security for maximum reliability.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container">
+        <div class="glass-card p-5 text-center">
+
+            <h2 class="fw-bold">
+                Ready To Build Something Extraordinary?
+            </h2>
+
+            <p class="mt-3">
+                Join thousands of creators and businesses already shaping
+                the future with innovative web experiences.
+            </p>
+
+            <a href="#" class="btn btn-custom mt-3">
+                Start Your Journey
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container text-center">
+        <p class="mb-0">
+            © 2026 FutureVerse. Designed for the next generation.
+        </p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
